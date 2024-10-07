@@ -26,6 +26,8 @@ Keybind.new(category, action, primary, secondary, alone)
 ```lua
 Keybind.new("Dialogs", "Open Options", "Ctrl+O", "")
 
+Keybind.new("Chat", "Send current chat line", { [CHAT_MODE.ON] = "Enter", [CHAT_MODE.OFF] = "" }, "") -- table for primary, string for secondary
+
 Keybind.new("Movement", "Go North", {[CHAT_MODE.ON] = "", [CHAT_MODE.OFF] = "W"}, {[CHAT_MODE.ON] = "Numpad8", [CHAT_MODE.OFF] = ""}, true)
 ```
 
